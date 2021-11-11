@@ -1,3 +1,3 @@
 #### 21.11.08 1st erd
 
-![스크린샷 2021-11-08 오후 10 56 40](https://user-images.githubusercontent.com/22045163/140754495-5e76e682-869a-4585-b36b-a9943aefa959.png)
+<img width="651" alt="스크린샷 2021-11-11 오후 11 56 25" src="https://user-images.githubusercontent.com/22045163/141319455-e960bd82-5646-4ef0-a519-76c2ebf5d081.png">
